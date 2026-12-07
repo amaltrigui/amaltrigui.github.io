@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amal Trigui — AI engineer &amp; researcher</title>
+<meta name="description" content="Amal Trigui, AI engineer and researcher in Munich: LLM agents, retrieval and generative models.">
+<meta property="og:title" content="Amal Trigui — AI engineer &amp; researcher">
+<meta property="og:description" content="LLM agents, retrieval, generative models. Walk around the fair to find out more.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#000000}a:hover{color:#000000}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bob{50%{transform:translateY(-10px)}}
+@keyframes float{50%{transform:translateY(-16px)}}
+.wheel{animation:spin 40s linear infinite;transform-origin:200px 190px}
+.bob{animation:bob 2.4s ease-in-out infinite}.bob2{animation:bob 2.4s ease-in-out -1.2s infinite}
+.float{animation:float 6s ease-in-out infinite}
+.ride{transition:transform .2s}.ride:hover{transform:translateY(-8px)}.ride:focus-visible{outline:3px solid #000000;outline-offset:6px;border-radius:12px}
+.scene{scrollbar-width:thin;scrollbar-color:#000000 #FFFFFF}
+.stars{background:none}
+.lights{background:radial-gradient(circle,#FF5D73 3px,transparent 4px) 0 0/34px 18px repeat-x}
+@media (prefers-reduced-motion:reduce){.wheel,.bob,.bob2,.float{animation:none}}
+</style>
+<style>.pill{background:transparent;color:#000000}.pill.on{background:#000000;color:#F5F5F5}[hidden]{display:none!important}</style>
+</head>
+<body>
+<div style="min-height: 100vh; background: #FFFFFF; color: #000000; font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column">
+  <header style="width: 100%; box-sizing: border-box; padding: 16px 24px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; border-bottom: 1px solid #E5E5E5">
+    <div>
+      <div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px">Amal Trigui</div>
+      <div style="color: #494949; font-size: 13px">AI engineer · researcher · Munich</div>
+    </div>
+    <nav aria-label="Sections" style="display: flex; flex-wrap: wrap; gap: 4px">
+      <button data-open="about" style="min-height: 44px; padding: 0 12px; background: none; border: 0; color: #000000; font: 500 15px Inter, sans-serif; cursor: pointer">About</button>
+      <button data-open="exp" style="min-height: 44px; padding: 0 12px; background: none; border: 0; color: #000000; font: 500 15px Inter, sans-serif; cursor: pointer">Experience</button>
+      <button data-open="research" style="min-height: 44px; padding: 0 12px; background: none; border: 0; color: #000000; font: 500 15px Inter, sans-serif; cursor: pointer">Research</button>
+      <button data-open="skills" style="min-height: 44px; padding: 0 12px; background: none; border: 0; color: #000000; font: 500 15px Inter, sans-serif; cursor: pointer">Skills</button>
+      <button data-open="travel" style="min-height: 44px; padding: 0 12px; background: none; border: 0; color: #000000; font: 500 15px Inter, sans-serif; cursor: pointer">Blog</button>
+      <button data-open="contact" style="min-height: 44px; padding: 0 18px; background: #FF5D73; border: 0; border-radius: 999px; color: #000000; font: 600 15px Inter, sans-serif; cursor: pointer">Contact</button>
+    </nav>
+  </header>
+
+  <div style="position: relative; flex: 1 0 auto">
+    <div class="scene" id="scene" style="overflow-x: auto; overflow-y: hidden; cursor: grab; user-select: none">
+      <div class="stars" style="position: relative; width: 3240px; height: 720px">
+        <div class="lights" style="position: absolute; left: 0; right: 0; top: 0; height: 18px" aria-hidden="true"></div>
+        <div aria-hidden="true" style="position: absolute; left: 2480px; top: 70px; width: 70px; height: 70px; border-radius: 50%; background: #FF5D73"></div>
+        <div aria-hidden="true" style="position: absolute; left: -200px; bottom: 90px; width: 1000px; height: 300px; border-radius: 50%; background: #EFEFEF"></div>
+        <div aria-hidden="true" style="position: absolute; left: 700px; bottom: 90px; width: 1200px; height: 380px; border-radius: 50%; background: #F5F5F5"></div>
+        <div aria-hidden="true" style="position: absolute; left: 1700px; bottom: 90px; width: 1000px; height: 280px; border-radius: 50%; background: #EFEFEF"></div>
+        <div aria-hidden="true" style="position: absolute; left: 2500px; bottom: 90px; width: 1000px; height: 340px; border-radius: 50%; background: #F5F5F5"></div>
+        <div aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; height: 132px; background: #494949; border-top: 4px solid #000000"></div>
+        <div aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 64px; height: 0; border-top: 3px dashed #F5F5F5"></div>
+
+        <svg aria-hidden="true" width="60" height="110" viewBox="0 0 60 110" style="position: absolute; left: 515px; bottom: 124px"><rect x="26" y="80" width="8" height="30" fill="#000000"></rect><circle cx="30" cy="52" r="28" fill="#000000"></circle><circle cx="20" cy="66" r="16" fill="#494949"></circle></svg><svg aria-hidden="true" width="60" height="90" viewBox="0 0 60 90" style="position: absolute; left: 2035px; bottom: 124px"><rect x="26" y="60" width="8" height="30" fill="#000000"></rect><circle cx="30" cy="32" r="28" fill="#000000"></circle><circle cx="20" cy="46" r="16" fill="#494949"></circle></svg><svg aria-hidden="true" width="60" height="100" viewBox="0 0 60 100" style="position: absolute; left: 2385px; bottom: 124px"><rect x="26" y="70" width="8" height="30" fill="#000000"></rect><circle cx="30" cy="42" r="28" fill="#000000"></circle><circle cx="20" cy="56" r="16" fill="#494949"></circle></svg><svg aria-hidden="true" width="60" height="95" viewBox="0 0 60 95" style="position: absolute; left: 2935px; bottom: 124px"><rect x="26" y="65" width="8" height="30" fill="#000000"></rect><circle cx="30" cy="37" r="28" fill="#000000"></circle><circle cx="20" cy="51" r="16" fill="#494949"></circle></svg><svg aria-hidden="true" width="60" height="110" viewBox="0 0 60 110" style="position: absolute; left: 3185px; bottom: 124px"><rect x="26" y="80" width="8" height="30" fill="#000000"></rect><circle cx="30" cy="52" r="28" fill="#000000"></circle><circle cx="20" cy="66" r="16" fill="#494949"></circle></svg>
+        <div style="position: absolute; left: 64px; top: 96px; width: 440px">
+          <p style="margin: 0 0 14px; color: #000000; font-weight: 700; font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase">Welcome to the fair</p>
+          <h1 style="margin: 0 0 18px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 52px; line-height: 1.04; letter-spacing: -0.02em">Hi, I'm Amal.</h1>
+          <p style="margin: 0 0 18px; color: #494949; font-size: 18px; line-height: 1.55">AI enthusiast and engineer who loves research: LLM agents, retrieval, generative models, and whatever paper I'm reading this week.</p>
+          <p style="margin: 0; color: #000000; font-weight: 600; font-size: 15px">Drag or scroll to walk around, and click a ride to step inside →</p>
+        </div>
+
+        <button class="ride" aria-label="About me — the entrance gate" data-ride="about" style="position: absolute; left: 580px; bottom: 112px; padding: 0; border: 0; background: none; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 12px">
+          <svg width="240" height="300" viewBox="0 0 240 300" aria-hidden="true">
+            <rect x="14" y="70" width="34" height="230" rx="4" fill="#FF5D73"></rect>
+            <rect x="192" y="70" width="34" height="230" rx="4" fill="#FF5D73"></rect>
+            <path d="M14 90 Q120 -10 226 90" fill="none" stroke="#FF5D73" stroke-width="14"></path>
+            <rect x="40" y="58" width="160" height="44" rx="8" fill="#F5F5F5"></rect>
+            <text x="120" y="87" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="20" fill="#000000">AMAL'S FAIR</text>
+            <g fill="#F5F5F5"><circle cx="30" cy="70" r="5"></circle><circle cx="62" cy="36" r="5"></circle><circle cx="100" cy="22" r="5"></circle><circle cx="140" cy="22" r="5"></circle><circle cx="178" cy="36" r="5"></circle><circle cx="210" cy="70" r="5"></circle></g>
+          </svg>
+          <span style="background: #F5F5F5; color: #000000; border-radius: 999px; padding: 8px 16px; font-size: 14px"><strong>About me</strong> · The gate</span>
+        </button>
+
+        <button class="ride" aria-label="Experience — the Ferris wheel" data-ride="exp" style="position: absolute; left: 900px; bottom: 112px; padding: 0; border: 0; background: none; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 12px">
+          <div style="position: relative; width: 400px; height: 480px">
+            <svg width="400" height="480" viewBox="0 0 400 480" aria-hidden="true" style="position: absolute; left: 0; top: 0">
+              <line x1="200" y1="190" x2="110" y2="478" stroke="#000000" stroke-width="12" stroke-linecap="round"></line>
+              <line x1="200" y1="190" x2="290" y2="478" stroke="#000000" stroke-width="12" stroke-linecap="round"></line>
+              <line x1="140" y1="390" x2="260" y2="390" stroke="#000000" stroke-width="6"></line>
+            </svg>
+            <svg class="wheel" width="400" height="380" viewBox="0 0 400 380" aria-hidden="true" style="position: absolute; left: 0; top: 0">
+              <circle cx="200" cy="190" r="170" fill="none" stroke="#FF5D73" stroke-width="6"></circle>
+              <circle cx="200" cy="190" r="140" fill="none" stroke="#FF5D73" stroke-width="2" stroke-dasharray="4 10"></circle>
+              <g stroke="#7C7A7A" stroke-width="2"><line x1="200" y1="20" x2="200" y2="360"></line><line x1="30" y1="190" x2="370" y2="190"></line><line x1="80" y1="70" x2="320" y2="310"></line><line x1="320" y1="70" x2="80" y2="310"></line></g>
+              <g><circle cx="200" cy="20" r="16" fill="#FF5D73"></circle><circle cx="320" cy="70" r="16" fill="#7C7A7A"></circle><circle cx="370" cy="190" r="16" fill="#494949"></circle><circle cx="320" cy="310" r="16" fill="#FF5D73"></circle><circle cx="200" cy="360" r="16" fill="#FF5D73"></circle><circle cx="80" cy="310" r="16" fill="#7C7A7A"></circle><circle cx="30" cy="190" r="16" fill="#494949"></circle><circle cx="80" cy="70" r="16" fill="#FF5D73"></circle></g>
+              <circle cx="200" cy="190" r="22" fill="#FF5D73"></circle><circle cx="200" cy="190" r="8" fill="#F5F5F5"></circle>
+            </svg>
+          </div>
+          <span style="background: #F5F5F5; color: #000000; border-radius: 999px; padding: 8px 16px; font-size: 14px"><strong>Experience</strong> · Ferris wheel</span>
+        </button>
+
+        <button class="ride" aria-label="Research — the fortune teller's tent" data-ride="research" style="position: absolute; left: 1370px; bottom: 112px; padding: 0; border: 0; background: none; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 12px">
+          <svg width="260" height="280" viewBox="0 0 260 280" aria-hidden="true">
+            <polygon points="20,280 130,30 240,280" fill="#494949"></polygon>
+            <polygon points="130,30 95,280 165,280" fill="#E04A60"></polygon>
+            <polygon points="130,150 100,280 160,280" fill="#000000"></polygon>
+            <circle cx="130" cy="246" r="20" fill="#7C7A7A"></circle><rect x="114" y="262" width="32" height="10" rx="3" fill="#FF5D73"></rect>
+            <line x1="130" y1="30" x2="130" y2="6" stroke="#FF5D73" stroke-width="4"></line><polygon points="130,6 156,14 130,22" fill="#FF5D73"></polygon>
+            <g fill="#F5F5F5"><circle cx="70" cy="220" r="4"></circle><circle cx="195" cy="210" r="4"></circle><circle cx="105" cy="120" r="3"></circle><circle cx="160" cy="110" r="3"></circle></g>
+          </svg>
+          <span style="background: #F5F5F5; color: #000000; border-radius: 999px; padding: 8px 16px; font-size: 14px"><strong>Research</strong> · Fortune teller</span>
+        </button>
+
+        <button class="ride" aria-label="Skills — the carousel" data-ride="skills" style="position: absolute; left: 1700px; bottom: 112px; padding: 0; border: 0; background: none; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 12px">
+          <svg width="320" height="300" viewBox="0 0 320 300" aria-hidden="true">
+            <polygon points="20,96 160,20 300,96" fill="#FF5D73"></polygon>
+            <polygon points="160,20 110,96 140,96" fill="#F5F5F5"></polygon><polygon points="160,20 180,96 210,96" fill="#F5F5F5"></polygon><polygon points="160,20 40,96 70,96" fill="#F5F5F5"></polygon><polygon points="160,20 250,96 280,96" fill="#F5F5F5"></polygon>
+            <g fill="#FF5D73"><circle cx="35" cy="98" r="12"></circle><circle cx="80" cy="98" r="12"></circle><circle cx="125" cy="98" r="12"></circle><circle cx="170" cy="98" r="12"></circle><circle cx="215" cy="98" r="12"></circle><circle cx="260" cy="98" r="12"></circle><circle cx="300" cy="98" r="10"></circle></g>
+            <g stroke="#7C7A7A" stroke-width="4"><line x1="70" y1="108" x2="70" y2="270"></line><line x1="160" y1="108" x2="160" y2="270"></line><line x1="250" y1="108" x2="250" y2="270"></line></g>
+            <g class="bob"><rect x="44" y="190" width="52" height="24" rx="12" fill="#7C7A7A"></rect><rect x="86" y="176" width="16" height="24" rx="6" fill="#7C7A7A"></rect></g>
+            <g class="bob2"><rect x="134" y="180" width="52" height="24" rx="12" fill="#494949"></rect><rect x="176" y="166" width="16" height="24" rx="6" fill="#494949"></rect></g>
+            <g class="bob"><rect x="224" y="190" width="52" height="24" rx="12" fill="#FF5D73"></rect><rect x="266" y="176" width="16" height="24" rx="6" fill="#FF5D73"></rect></g>
+            <rect x="20" y="266" width="280" height="22" rx="6" fill="#FF5D73"></rect><rect x="36" y="288" width="248" height="12" rx="4" fill="#000000"></rect>
+          </svg>
+          <span style="background: #F5F5F5; color: #000000; border-radius: 999px; padding: 8px 16px; font-size: 14px"><strong>Skills</strong> · Carousel</span>
+        </button>
+
+        <button class="ride" aria-label="Cooking blog — the candy shop" data-ride="cooking" style="position: absolute; left: 2100px; bottom: 112px; padding: 0; border: 0; background: none; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 12px">
+          <svg width="280" height="260" viewBox="0 0 280 260" aria-hidden="true">
+            <rect x="20" y="80" width="240" height="180" fill="#FFE3E7"></rect>
+            <g><rect x="10" y="50" width="40" height="40" fill="#FF5D73"></rect><rect x="50" y="50" width="40" height="40" fill="#F5F5F5"></rect><rect x="90" y="50" width="40" height="40" fill="#FF5D73"></rect><rect x="130" y="50" width="40" height="40" fill="#F5F5F5"></rect><rect x="170" y="50" width="40" height="40" fill="#FF5D73"></rect><rect x="210" y="50" width="40" height="40" fill="#F5F5F5"></rect><rect x="250" y="50" width="20" height="40" fill="#FF5D73"></rect></g>
+            <rect x="60" y="8" width="160" height="36" rx="8" fill="#000000"></rect>
+            <text x="140" y="33" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="18" fill="#F5F5F5">CANDY SHOP</text>
+            <rect x="40" y="120" width="110" height="90" rx="6" fill="#F5F5F5"></rect>
+            <g stroke="#7C7A7A" stroke-width="3"><line x1="70" y1="170" x2="70" y2="205"></line><line x1="95" y1="165" x2="95" y2="205"></line><line x1="120" y1="172" x2="120" y2="205"></line></g>
+            <circle cx="70" cy="160" r="12" fill="#7C7A7A"></circle><circle cx="95" cy="152" r="14" fill="#FF5D73"></circle><circle cx="120" cy="162" r="11" fill="#494949"></circle>
+            <rect x="175" y="140" width="60" height="120" rx="6" fill="#000000"></rect><circle cx="222" cy="200" r="4" fill="#FF5D73"></circle>
+          </svg>
+          <span style="background: #F5F5F5; color: #000000; border-radius: 999px; padding: 8px 16px; font-size: 14px"><strong>Cooking</strong> · Candy shop</span>
+        </button>
+
+        <button class="ride" aria-label="Knitting blog — the yarn stall" data-ride="knitting" style="position: absolute; left: 2450px; bottom: 112px; padding: 0; border: 0; background: none; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 12px">
+          <svg width="230" height="230" viewBox="0 0 230 230" aria-hidden="true">
+            <g><rect x="10" y="20" width="35" height="40" fill="#7C7A7A"></rect><rect x="45" y="20" width="35" height="40" fill="#F5F5F5"></rect><rect x="80" y="20" width="35" height="40" fill="#7C7A7A"></rect><rect x="115" y="20" width="35" height="40" fill="#F5F5F5"></rect><rect x="150" y="20" width="35" height="40" fill="#7C7A7A"></rect><rect x="185" y="20" width="35" height="40" fill="#F5F5F5"></rect></g>
+            <g stroke="#7C7A7A" stroke-width="5"><line x1="24" y1="60" x2="24" y2="230"></line><line x1="206" y1="60" x2="206" y2="230"></line></g>
+            <rect x="14" y="150" width="202" height="80" rx="4" fill="#000000"></rect>
+            <circle cx="62" cy="128" r="24" fill="#FF5D73"></circle><circle cx="115" cy="124" r="28" fill="#494949"></circle><circle cx="168" cy="130" r="22" fill="#FF5D73"></circle>
+            <g fill="none" stroke="#F5F5F5" stroke-width="2" opacity="0.35"><path d="M44 118 Q62 140 80 120"></path><path d="M92 112 Q115 140 140 114"></path><path d="M150 122 Q168 142 186 124"></path></g>
+            <line x1="132" y1="100" x2="160" y2="70" stroke="#F5F5F5" stroke-width="3"></line><line x1="140" y1="104" x2="172" y2="78" stroke="#F5F5F5" stroke-width="3"></line>
+          </svg>
+          <span style="background: #F5F5F5; color: #000000; border-radius: 999px; padding: 8px 16px; font-size: 14px"><strong>Knitting</strong> · Yarn stall</span>
+        </button>
+
+        <button class="ride" aria-label="Travel blog — the hot-air balloon" data-ride="travel" style="position: absolute; left: 2730px; bottom: 112px; padding: 0; border: 0; background: none; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 12px">
+          <svg class="float" width="200" height="360" viewBox="0 0 200 360" aria-hidden="true">
+            <ellipse cx="100" cy="110" rx="86" ry="100" fill="#FF5D73"></ellipse>
+            <ellipse cx="100" cy="110" rx="54" ry="100" fill="#FF5D73"></ellipse>
+            <ellipse cx="100" cy="110" rx="22" ry="100" fill="#FF5D73"></ellipse>
+            <g stroke="#7C7A7A" stroke-width="2"><line x1="40" y1="182" x2="78" y2="280"></line><line x1="160" y1="182" x2="122" y2="280"></line></g>
+            <rect x="74" y="278" width="52" height="40" rx="6" fill="#000000"></rect>
+            <line x1="100" y1="318" x2="100" y2="360" stroke="#000000" stroke-width="3" stroke-dasharray="4 4"></line>
+          </svg>
+          <span style="background: #F5F5F5; color: #000000; border-radius: 999px; padding: 8px 16px; font-size: 14px"><strong>Travel</strong> · Balloon ride</span>
+        </button>
+
+        <button class="ride" aria-label="Contact — the ticket booth" data-ride="contact" style="position: absolute; left: 3000px; bottom: 112px; padding: 0; border: 0; background: none; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 12px">
+          <svg width="180" height="230" viewBox="0 0 180 230" aria-hidden="true">
+            <polygon points="10,60 90,10 170,60" fill="#7C7A7A"></polygon>
+            <rect x="24" y="60" width="132" height="170" fill="#F5F5F5"></rect>
+            <rect x="44" y="84" width="92" height="64" rx="6" fill="#000000"></rect>
+            <text x="90" y="122" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="16" fill="#F5F5F5">TICKETS</text>
+            <rect x="24" y="160" width="132" height="12" fill="#FF5D73"></rect>
+            <rect x="70" y="186" width="40" height="22" rx="3" fill="#FF5D73" transform="rotate(-8 90 197)"></rect>
+          </svg>
+          <span style="background: #F5F5F5; color: #000000; border-radius: 999px; padding: 8px 16px; font-size: 14px"><strong>Contact</strong> · Ticket booth</span>
+        </button>
+      </div>
+    </div>
+    <div style="position: absolute; right: 20px; bottom: 20px; display: flex; gap: 10px">
+      <button aria-label="Walk left" id="walkL" style="width: 48px; height: 48px; border-radius: 999px; border: 0; background: #F5F5F5; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button>
+      <button aria-label="Walk right" id="walkR" style="width: 48px; height: 48px; border-radius: 999px; border: 0; background: #FF5D73; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button>
+    </div>
+  </div>
+
+  <div id="overlay" hidden>
+    <div id="backdrop" style="position: fixed; inset: 0; background: rgba(10, 12, 30, 0.72); overflow-y: auto; padding: 40px 16px; box-sizing: border-box; z-index: 10">
+      <div role="dialog" aria-modal="true" style="position: relative; max-width: 760px; margin: 0 auto; background: #F5F5F5; color: #000000; border-radius: 18px; padding: 40px 36px; box-sizing: border-box; font-size: 16px; line-height: 1.6">
+        <button aria-label="Close" data-close style="position: absolute; right: 14px; top: 14px; width: 44px; height: 44px; border: 0; border-radius: 999px; background: #EBEBEB; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+
+        <div data-sec="about" hidden>
+          <div>
+            <h2 style="margin: 0 0 16px; font: 800 36px 'Bricolage Grotesque', sans-serif">About me</h2>
+            <p style="margin: 0 0 14px">I'm an AI engineer in Munich who gets genuinely excited about this field. I like building things that work in production, LLM agents, tool use and retrieval above all, and I like research just as much: reading papers, running experiments and writing them up.</p>
+            <p style="margin: 0 0 14px">Most recently I was a Machine Learning Engineer at Kyrall, where I helped design and ship a multi-agent LLM system and built its retrieval layer. Before that I did research at BMW Group that led to papers at ECCV 2024 and IEEE CAI 2026.</p>
+            <p style="margin: 0 0 20px">I grew up in Sfax, Tunisia, came to Germany with a DAAD scholarship, and studied at TUM and HKUST. Away from the keyboard I'm travelling, cooking or knitting.</p>
+            <p style="margin: 0; color: #494949; font-size: 15px"><strong style="color: #000000">Languages:</strong> Arabic (native) · French · English · German · Spanish (beginner)</p>
+          </div>
+        </div>
+
+        <div data-sec="exp" hidden>
+          <div style="display: flex; flex-direction: column; gap: 24px">
+            <h2 style="margin: 0; font: 800 36px 'Bricolage Grotesque', sans-serif">Experience</h2>
+            <div>
+              <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px"><strong style="font-size: 18px">Machine Learning Engineer · Kyrall</strong><span style="color: #494949">09/2025 – 12/2026</span></div>
+              <ul style="margin: 8px 0 0; padding-left: 20px">
+                <li>Co-designed and shipped a multi-agent LLM architecture (planning, retrieval, generation, automated verification), in production since 07/2026.</li>
+                <li>Built the retrieval systems end to end: multimodal RAG on ChromaDB and GraphRAG on FalkorDB, plus research on hybrid retrieval and reranking.</li>
+                <li>Connected tools to agent workflows with the Model Context Protocol (MCP).</li>
+                <li>Took the service to production: load-tested to 1,000 generations/min on one instance, Azure deployment, CI/CD and observability.</li>
+              </ul>
+            </div>
+            <div>
+              <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px"><strong style="font-size: 18px">Master Thesis · BMW Group</strong><span style="color: #494949">05/2024 – 12/2024</span></div>
+              <p style="margin: 8px 0 0">Research on diffusion models and efficient encodings for generative design, with state-of-the-art results and 60–90% less GPU power. Grade 1.0, paper at IEEE CAI 2026.</p>
+            </div>
+            <div>
+              <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px"><strong style="font-size: 18px">Research Intern · BMW Group</strong><span style="color: #494949">10/2023 – 03/2024</span></div>
+              <p style="margin: 8px 0 0">Co-developed Fréchet Denoised Distance, a new metric for evaluating generative models, validated against human experts (ECCV 2024).</p>
+            </div>
+            <div>
+              <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px"><strong style="font-size: 18px">Research Assistant · TUM</strong><span style="color: #494949">04/2023 – 09/2023</span></div>
+              <p style="margin: 8px 0 0">Transfer learning and model generalization in remote sensing.</p>
+            </div>
+            <div>
+              <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px"><strong style="font-size: 18px">Intern &amp; Working Student · Berger Engineering</strong><span style="color: #494949">09/2020 – 11/2021</span></div>
+              <p style="margin: 8px 0 0">Storage and retrieval system in C++ and MATLAB, GUI features in Qt.</p>
+            </div>
+            <h3 style="margin: 8px 0 0; font: 700 24px 'Bricolage Grotesque', sans-serif">Education</h3>
+            <div><strong>M.Sc. Robotics, Cognition, Intelligence · TUM</strong><br><span style="color: #494949">2022 – 2024 · Thesis grade 1.0 · semester abroad at HKUST, Hong Kong</span></div>
+            <div><strong>B.Sc. Electrical Engineering &amp; Information Technology · TUM</strong><br><span style="color: #494949">2018 – 2022</span></div>
+            <div><strong>Baccalauréat, Mathematics · Elite High School of Sfax</strong><br><span style="color: #494949">2017 · Top 10 nationally · DAAD scholarship 2017–2024</span></div>
+          </div>
+        </div>
+
+        <div data-sec="research" hidden>
+          <div style="display: flex; flex-direction: column; gap: 20px">
+            <h2 style="margin: 0; font: 800 36px 'Bricolage Grotesque', sans-serif">Research</h2>
+            <p style="margin: 0">I'm drawn to research that ends up in real systems. Topics I keep coming back to:</p>
+            <div style="display: flex; flex-wrap: wrap; gap: 8px">
+              <span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">LLM agents &amp; tool use</span>
+              <span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">Retrieval, GraphRAG &amp; reranking</span>
+              <span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">Generative models &amp; diffusion</span>
+              <span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">Evaluating generative models</span>
+            </div>
+            <h3 style="margin: 8px 0 0; font: 700 24px 'Bricolage Grotesque', sans-serif">Publications</h3>
+            <div style="background: #FFFFFF; border-radius: 12px; padding: 20px 22px">
+              <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #000000">IEEE CAI 2026 · JOINT FIRST AUTHOR</span>
+              <p style="margin: 6px 0 0; font-weight: 600; font-size: 17px">A Mesh Is Worth 512 Numbers: Spectral-domain Diffusion Modeling for High-dimension Shape Generation</p>
+            </div>
+            <div style="background: #FFFFFF; border-radius: 12px; padding: 20px 22px">
+              <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #000000">ECCV 2024 · SECOND AUTHOR</span>
+              <p style="margin: 6px 0 0; font-weight: 600; font-size: 17px">Fréchet Denoised Distance: Enhancing Plausibility Evaluation for Generated Designs with Denoising Autoencoder</p>
+            </div>
+          </div>
+        </div>
+
+        <div data-sec="skills" hidden>
+          <div style="display: flex; flex-direction: column; gap: 18px">
+            <h2 style="margin: 0; font: 800 36px 'Bricolage Grotesque', sans-serif">Skills</h2>
+            <div><p style="margin: 0 0 8px; font-weight: 600">LLMs &amp; agents</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">LangGraph / LangChain</span><span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">Multi-agent systems</span><span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">MCP</span><span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">Tool calling</span><span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">RAG &amp; GraphRAG</span><span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">Hybrid search &amp; reranking</span><span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">Fine-tuning (LoRA)</span><span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">Qwen · Mistral · Gemma</span></div></div><div><p style="margin: 0 0 8px; font-weight: 600">Machine learning</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">PyTorch</span><span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">TensorFlow</span><span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">Hugging Face</span><span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">scikit-learn</span><span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">Diffusion models</span><span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">Computer vision</span></div></div><div><p style="margin: 0 0 8px; font-weight: 600">Data &amp; infrastructure</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">FalkorDB</span><span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">ChromaDB</span><span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">FastAPI</span><span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">Docker</span><span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">Azure</span><span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">GitHub Actions</span><span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">k6</span><span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">Sentry</span></div></div><div><p style="margin: 0 0 8px; font-weight: 600">Programming</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">Python</span><span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">C++</span><span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">SQL</span><span style="padding: 6px 12px; background: #FFFFFF; border-radius: 999px; font-size: 14px">MATLAB</span></div></div>
+          </div>
+        </div>
+
+        <div data-sec="contact" hidden>
+          <div>
+            <h2 style="margin: 0 0 12px; font: 800 36px 'Bricolage Grotesque', sans-serif">Say hello</h2>
+            <p style="margin: 0 0 22px">Happy to talk about agents, retrieval, a paper you liked, or a good recipe.</p>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px">
+              <a href="mailto:amaltrigui@icloud.com" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; background: #000000; color: #F5F5F5; border-radius: 999px; font-weight: 600; text-decoration: none">amaltrigui@icloud.com</a>
+              <a href="https://www.linkedin.com/in/amal-trigui-4a2bb7197/" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border: 2px solid #000000; color: #000000; border-radius: 999px; font-weight: 600; text-decoration: none">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+
+        <div data-sec="blog" hidden>
+          <div>
+            <div style="display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px">
+              <button data-open="travel" class="pill" data-pill="travel" style="min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px solid #000000; font: 600 15px Inter, sans-serif; cursor: pointer">Travel</button>
+              <button data-open="cooking" class="pill" data-pill="cooking" style="min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px solid #000000; font: 600 15px Inter, sans-serif; cursor: pointer">Cooking</button>
+              <button data-open="knitting" class="pill" data-pill="knitting" style="min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px solid #000000; font: 600 15px Inter, sans-serif; cursor: pointer">Knitting</button>
+            </div>
+            <h2 id="blogTitle" style="margin: 0 0 8px; font: 800 36px 'Bricolage Grotesque', sans-serif"></h2>
+            <p id="blogIntro" style="margin: 0 0 22px; color: #494949"></p>
+            <div style="border: 2px dashed #7C7A7A; border-radius: 12px; padding: 28px; text-align: center; color: #494949">
+              <p style="margin: 0 0 4px; font-weight: 600; color: #000000">This stall opens soon</p>
+              <p style="margin: 0">First post coming soon: [YOUR FIRST POST TITLE]</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  var blogs={travel:['Travel','Trips, cities and the food I found there.'],cooking:['Cooking','Recipes from home and from my kitchen in Munich.'],knitting:['Knitting','Projects, patterns and works in progress.']};
+  var ov=document.getElementById('overlay'),bd=document.getElementById('backdrop'),scene=document.getElementById('scene'),drag=null,moved=false,last=null;
+  function open(k){
+    last=document.activeElement;
+    var sec=blogs[k]?'blog':k;
+    document.querySelectorAll('[data-sec]').forEach(function(e){e.hidden=e.getAttribute('data-sec')!==sec;});
+    if(blogs[k]){document.getElementById('blogTitle').textContent=blogs[k][0];document.getElementById('blogIntro').textContent=blogs[k][1];
+      document.querySelectorAll('[data-pill]').forEach(function(p){p.classList.toggle('on',p.getAttribute('data-pill')===k);});}
+    ov.hidden=false;document.body.style.overflow='hidden';bd.scrollTop=0;ov.querySelector('[data-close]').focus();
+  }
+  function close(){ov.hidden=true;document.body.style.overflow='';if(last&&last.focus)last.focus();}
+  document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){open(b.getAttribute('data-open'));});});
+  document.querySelectorAll('[data-ride]').forEach(function(b){b.addEventListener('click',function(){if(moved){moved=false;return;}open(b.getAttribute('data-ride'));});});
+  document.querySelectorAll('[data-close]').forEach(function(b){b.addEventListener('click',close);});
+  bd.addEventListener('click',function(e){if(e.target===bd)close();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!ov.hidden)close();});
+  scene.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;drag={x:e.clientX,s:scene.scrollLeft};moved=false;});
+  scene.addEventListener('pointermove',function(e){if(!drag)return;var dx=e.clientX-drag.x;if(Math.abs(dx)>5)moved=true;scene.scrollLeft=drag.s-dx;});
+  ['pointerup','pointerleave'].forEach(function(t){scene.addEventListener(t,function(){drag=null;});});
+  document.getElementById('walkL').addEventListener('click',function(){scene.scrollBy({left:-520,behavior:'smooth'});});
+  document.getElementById('walkR').addEventListener('click',function(){scene.scrollBy({left:520,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
